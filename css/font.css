@@ -1,0 +1,8 @@
+@charset "utf-8";
+/* 한국어 깨지지않게 해주는 */
+
+@font-face {
+ font-family: 'handel gothic';
+ src: url(../font/handel gothic.ttf) format('truetype');
+}
+/* 폰트 다운받을때 ttf확장자(만약없으면 ttf로 변환해서써야함) */
